@@ -10,8 +10,19 @@ automation to some tasks in the map editor using the Openplanet provided scripti
 
 ### Plugin Interface
 
-Open the plugin's interface by clicking the "Main Window" option in the Plugins menu under "Editor Helpers".
+![Editor Helpers in the Plugins Menu](img/home/plugins-menu-mainwindow.gif)
 
-![Editor Helpers in the Plugins Menu](./img/home/plugins-menu-mainwindow.gif)
+Open the plugin's interface by clicking the "Main Window" option in the Plugins menu under "Editor Helpers". This menu
+option also acts as a toggle and if the window is already shown then a check mark will be shown and clicking the option
+will cause the window to close.
 
+![Editor Helpers Main Window](img/home/mainwindow-sections.gif)
 
+The Editor Helpers main window is split into 4 sections: Actions, Display, Build, and Info.
+
+* The [Actions](Actions.md) section contains buttons and hotkeys that will perform actions in the editor.
+* The Display section contains options to control what is displayed in the editor.
+* The Build section contains controls for building and placing blocks in the editor.
+* The Info section contains a display of information about the map or the editor.
+
+Each of these sections can be expanded or collapsed by clicking on the section header.
