@@ -35,7 +35,7 @@ The default "Helpers" have a white alpha layer that somewhat obstructs the map b
 the "Transparent" option will remove this and leave only the grid.
 
 > NOTE: You must change the vertical altitude at least one tick in order for the placement grid transparancy to update
-> after you select it.
+> after you select or deselect it.
 
 ## Camera Mode
 
