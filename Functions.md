@@ -1,11 +1,46 @@
+The interface of the plugin is sorted in 4 distinct sections: Action, Display, Build, and Info. Contained within each
+of these sections there are a variety of functions which can manipulate or interact with the editor. On this page we
+will preset each of the individual functions of the plugin, sorted by their location in the user interface.
+
+* [Action](./Functions#action)
+* [Display](./Functions#display)
+* [Build](./Functions#build)
+* [Info](./Functions#info)
+
+# Action
+
+The Action section contains specific actions which can be performed in the editor.
+
+* [Quicksave](./Functions#quicksave)
+* [Hotkeys](./Functions#hotkeys)
+
+![Action Section](./img/action/action-section.gif)
+
+## Quicksave
+
+The "Save Map" button will instantly save the map. This uses a function inside the game's API which just accepts the
+map name and saves to a file without any dialogs. If you would like to save the map to a different map name then use
+the normal saving method through the editor UI or with the hotkey <kbd>S</kbd>.
+
+## Hotkeys
+
+"Hover for Active Hotkeys" will display a tooltip with the currently active plugin hotkeys. This does not include game
+hotkeys but only hotkeys from the plugin.
+
+Plugin hotkeys can be enabled, disabled, and rebound from within the plugin settings. Open the plugin settings from the
+top bar menu **Openplanet | Settings | Editor Helpers**. Then scroll down until you see the "Hotkeys" header.
+
+
+# Display
+
 The display section has controls which can change the display of information in the map editor as well as the
 visibility of additional windows.
 
-* [Block Helpers](./Display#block-helpers)
-* [Block Cursor](./Display#block-cursor)
-* [Placement Grid](./Display#placement-grid)
-* [Camera Mode](./Display#camera-mode)
-* [Custom Palette](./Display#custom-palette)
+* [Block Helpers](./Functions#block-helpers)
+* [Block Cursor](./Functions#block-cursor)
+* [Placement Grid](./Functions#placement-grid)
+* [Camera Mode](./Functions#camera-mode)
+* [Custom Palette](./Functions#custom-palette)
 
 ![Display Section](./img/display/display-section.gif)
 
@@ -65,3 +100,13 @@ trying to create a semi-random distribution of different ones.
 
 You can open the Custom Palette window by checking the box next to "Show Custom Palette Window" or from the Openplanet
 top bar under **Plugins | Editor Helpers | Custom Palette**.
+
+# Build
+
+The build section of the plugin interface contains functions which interact with blocks and items as you are building.
+
+> TODO: WIP
+
+# Info
+
+The info section of the plugin interface contains functions which provide information about the map and the editor.

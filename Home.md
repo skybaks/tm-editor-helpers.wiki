@@ -20,9 +20,9 @@ will cause the window to close.
 
 The Editor Helpers main window is split into 4 sections: Action, Display, Build, and Info.
 
-* The [Action](./Action) section contains buttons and hotkeys that will perform actions in the editor.
-* The [Display](./Display) section contains options to control what is displayed in the editor.
-* The Build section contains controls for building and placing blocks in the editor.
-* The Info section contains a display of information about the map or the editor.
+* The [Action](./Functions#action) section contains buttons and hotkeys that will perform actions in the editor.
+* The [Display](./Functions#display) section contains options to control what is displayed in the editor.
+* The [Build](./Functions#build) section contains controls for building and placing blocks in the editor.
+* The [Info](./Functions#info) section contains a display of information about the map or the editor.
 
 Each of these sections can be expanded or collapsed by clicking on the section header.
