@@ -112,17 +112,41 @@ top bar under **Plugins | Editor Helpers | Custom Palette**.
 
 The build section of the plugin interface contains functions which interact with blocks and items as you are building.
 
-# Custom Item Placement
+## Custom Item Placement
 
-# Precise Rotation
+## Precise Rotation
 
-# Rotation Randomizer
+The precise rotation function allows for more fine grained rotation of items and freeblocks in the pitch and roll axes
+than what the game provides with the Left/Right/Up/Down arrow keys.
 
-# Freeblock Placement
+![Precise Rotation](./img/functions/build-precise-rotation.gif)
 
-# Default Block Mode
+To change the pitch or roll of the current freeblock or item in your cursor, simply enter the desired rotation in
+degrees.
 
-# Mood Changer
+As an added convenience, the step size is provided for matching angles of ingame slopes. The step size dropdown
+selection changes what will get added or subtracted from the current angle when you click the "+" or "-" buttons to the
+right of the angle. The slope step sizes are:
+
+| Preset Name  | Angle (degrees)  |
+|--------------|------------------|
+| Default      |             15.0 |
+| Half-Bislope | atan  4.0 / 32.0 |
+| BiSlope      | atan  8.0 / 32.0 |
+| Slope2       | atan 16.0 / 32.0 |
+| Slope3       | atan 24.0 / 32.0 |
+| Slope4       | atan 32.0 / 32.0 |
+
+In Trackmania Stadium, the ingame slopes are BiSlope for road and Slope2 for platform. You might find some usefulness
+out of the additional presets nevertheless.
+
+## Rotation Randomizer
+
+## Freeblock Placement
+
+## Default Block Mode
+
+## Mood Changer
 
 The mood changer function is an interface to the map's time of day. From this you can set the map to be any time of day
 from 00:00:00 to 23:59:59.
