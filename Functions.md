@@ -147,10 +147,16 @@ The podium check shows a simple display in the Info section. When there is a val
 icon will be displayed. Otherwise, a red X icon will be shown as depicted above.
 
 The podium check also includes an option to display a small notification in the upper left corner of the screen if
-there is an invalid number of podiums on the map whenever it is saved. This notification can be enabled, disabled, and configured in
-the Openplanet settings.
+there is an invalid number of podiums on the map whenever it is saved. This notification can be enabled, disabled, and
+configured in the Openplanet settings.
 
 If you want a more game-native podium reminder check out my port of dommy's reminder plugin from Trackmania 2
 ([link](https://gist.github.com/skybaks/cea41815f27b5e4422a7e95006f2f4d7)).
 
 ## Cursor Position
+
+![Cursor Position](./img/functions/info-cursor-position.gif)
+
+The cursor position function is a very simple display of the \<X,Y,Z> position of the block cursor according to the
+freeblock coordinate grid. In this grid, each standard block unit is 32.0 wide and 8.0 tall. There is really not
+anything else to this function.
