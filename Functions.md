@@ -137,4 +137,20 @@ referenced media either contains a valid url or is an embedded game resource. Th
 
 ## Podium Check
 
+The podium check function scans the map file after each save looking for podium blocks/items. The podium is a special
+type of block/item which displays the top 3 players following a match in online play and is a nice thing for players on
+the map. However, it can be quite easy to forget to place a podium when you are building and releasing a map.
+
+![Uh-oh, no podiums!](./img/functions/info-podium-check.gif)
+
+The podium check shows a simple display in the Info section. When there is a valid number of podiums, a green checkmark
+icon will be displayed. Otherwise, a red X icon will be shown as depicted above.
+
+The podium check also includes an option to display a small notification in the upper left corner of the screen if
+there is an invalid number of podiums on the map whenever it is saved. This notification can be enabled, disabled, and configured in
+the Openplanet settings.
+
+If you want a more game-native podium reminder check out my port of dommy's reminder plugin from Trackmania 2
+([link](https://gist.github.com/skybaks/cea41815f27b5e4422a7e95006f2f4d7)).
+
 ## Cursor Position
