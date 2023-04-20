@@ -3,16 +3,29 @@ of these sections there are a variety of functions which can manipulate or inter
 will preset each of the individual functions of the plugin, sorted by their location in the user interface.
 
 * [Action](./Functions#action)
+    * [Quicksave](./Functions#quicksave)
+    * [Hotkeys](./Functions#hotkeys)
 * [Display](./Functions#display)
+    * [Block Helpers](./Functions#block-helpers)
+    * [Block Cursor](./Functions#block-cursor)
+    * [Placement Grid](./Functions#placement-grid)
+    * [Camera Mode](./Functions#camera-mode)
+    * [Custom Palette](./Functions#custom-palette)
 * [Build](./Functions#build)
+    * [Custom Item Placement](./Functions#custom-item-placement)
+    * [Precise Rotation](./Functions#precise-rotation)
+    * [Rotation Randomizer](./Functions#rotation-randomizer)
+    * [Freeblock Placement](./Functions#freeblock-placement)
+    * [Default Block Mode](./Functions#default-block-mode)
+    * [Mood Changer](./Functions#mood-changer)
 * [Info](./Functions#info)
+    * [Locators](./Functions#locators)
+    * [Podium Check](./Functions#podium-check)
+    * [Cursor Position](./Functions#cursor-position)
 
 # Action
 
 The Action section contains specific actions which can be performed in the editor.
-
-* [Quicksave](./Functions#quicksave)
-* [Hotkeys](./Functions#hotkeys)
 
 ![Action Section](./img/functions/action-section.gif)
 
@@ -35,12 +48,6 @@ top bar menu **Openplanet | Settings | Editor Helpers**. Then scroll down until 
 
 The display section has controls which can change the display of information in the map editor as well as the
 visibility of additional windows.
-
-* [Block Helpers](./Functions#block-helpers)
-* [Block Cursor](./Functions#block-cursor)
-* [Placement Grid](./Functions#placement-grid)
-* [Camera Mode](./Functions#camera-mode)
-* [Custom Palette](./Functions#custom-palette)
 
 ![Display Section](./img/functions/display-section.gif)
 
@@ -105,15 +112,35 @@ top bar under **Plugins | Editor Helpers | Custom Palette**.
 
 The build section of the plugin interface contains functions which interact with blocks and items as you are building.
 
-> TODO: WIP
+# Custom Item Placement
+
+# Precise Rotation
+
+# Rotation Randomizer
+
+# Freeblock Placement
+
+# Default Block Mode
+
+# Mood Changer
+
+The mood changer function is an interface to the map's time of day. From this you can set the map to be any time of day
+from 00:00:00 to 23:59:59.
+
+![Mood Changer](./img/functions/build-mood-changer.gif)
+
+To change the time of day to something else, enter your desired time into the box labeled "Set map time". If the time
+you enter is in the valid form of HH:MM:SS where HH is two digits for hours, MM is two digits for minutes, and SS is
+two digits for seconds, then the red X icon will change to reveal a "Set time" button. Clicking the button will apply
+your entered time to the map.
+
+The dropdown box above also includes a variety of preset times. These can be the default times for Sunrise, Day,
+Sunset, and Night but also include several interesting times dealing with when the stadium lights and night effects
+turn on and off. Selecting a preset mood from the dropdown will immediately apply the time to the map.
 
 # Info
 
 The info section of the plugin interface contains functions which provide information about the map and the editor.
-
-* [Locators](./Functions#locators)
-* [Podium Check](./Functions#podium-check)
-* [Cursor Position](./Functions#cursor-position)
 
 ## Locators
 
