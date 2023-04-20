@@ -14,7 +14,7 @@ The Action section contains specific actions which can be performed in the edito
 * [Quicksave](./Functions#quicksave)
 * [Hotkeys](./Functions#hotkeys)
 
-![Action Section](./img/action/action-section.gif)
+![Action Section](./img/functions/action-section.gif)
 
 ## Quicksave
 
@@ -42,14 +42,14 @@ visibility of additional windows.
 * [Camera Mode](./Functions#camera-mode)
 * [Custom Palette](./Functions#custom-palette)
 
-![Display Section](./img/display/display-section.gif)
+![Display Section](./img/functions/display-section.gif)
 
 ## Block Helpers
 
 "Block helpers", sometimes also called "Clip helpers" are the brightly colored geometry that covers the connectors of
 certain blocks. The display of these helpers can be toggled on or off using the "Block Helpers Off" checkbox.
 
-![Comparison of Block Helpers On and Off](./img/display/block-helpers-comparison.gif)
+![Comparison of Block Helpers On and Off](./img/functions/display-block-helpers-comparison.gif)
 
 The left side shows what blocks in the editor look like with the helpers enabled which is the default state of the
 editor. On the right side is what you would see with the helpers turned off.
@@ -59,7 +59,7 @@ editor. On the right side is what you would see with the helpers turned off.
 The block cursor is the partially transparent colored geometry surrounding the selected block before you place it. If
 you do not want to see that as you build then you can enable the setting "Block Cursor Hidden" to turn it off.
 
-![Comparison of Block Cursor On and Off](./img/display/block-cursor-comparison.gif)
+![Comparison of Block Cursor On and Off](./img/functions/display-block-cursor-comparison.gif)
 
 The left side shows what a block with the cursor geometry looks like which is the default state of the editor. On the
 right side is what you would see with the cursor hidden.
@@ -70,12 +70,12 @@ The placement grid, also called "Helpers" shows a visualization of the block gri
 is very helpful for placing blocks on the grid when mapping in Freeblock Mode or in Item mode. The "Helpers" can be
 turned on by selecting "Placement Grid On".
 
-![Placement Grid](./img/display/placement-grid-options.gif)
+![Placement Grid](./img/functions/display-placement-grid-options.gif)
 
 The default "Helpers" have a white alpha layer that somewhat obstructs the map below the current elevation. Selecting
 the "Transparent" option will remove this and leave only the grid.
 
-> NOTE: You must change the vertical altitude at least one tick in order for the placement grid transparancy to update
+> NOTE: You must change the vertical altitude at least one tick in order for the placement grid transparency to update
 > after you select or deselect it.
 
 ## Camera Mode
@@ -110,3 +110,31 @@ The build section of the plugin interface contains functions which interact with
 # Info
 
 The info section of the plugin interface contains functions which provide information about the map and the editor.
+
+* [Locators](./Functions#locators)
+* [Podium Check](./Functions#podium-check)
+* [Cursor Position](./Functions#cursor-position)
+
+## Locators
+
+The Locators function reads the map file after every save and displays the embedded locator urls. When you include
+media in your map such as signs, mods, or music, the actual file itself is not included in the map. Instead, the map
+contains a link to where that particular piece of media can be downloaded.
+
+![Locators UI](./img/functions/info-locators.gif)
+
+Expand or collapse the Locators table by clicking on the "Locators" header. The icon on the right shows that the
+referenced media either contains a valid url or is an embedded game resource. The columns are the following:
+
+* **Status Icon**: Displays a green chain link when the media is valid and a red broken chain when there is not a URL
+    associated with the media.
+* **File**: The file column of the locators table contains the filename as the game sees it. It is a relative path to a
+    real or virtual location in the game files.
+* **Url**: If the media is not an embedded game resource then this will display the link to the media which is embedded
+    into the map file. If it is a game resource then greyed out text will be displayed with the words "\<ingame resource>".
+* **Open Link Button**: If the media is not a game resource then this column will contain a button which, when clicked,
+    will open the embedded URL in the default browser.
+
+## Podium Check
+
+## Cursor Position
