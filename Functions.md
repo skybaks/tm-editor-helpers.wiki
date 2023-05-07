@@ -142,7 +142,42 @@ out of the additional presets nevertheless.
 
 ## Rotation Randomizer
 
+The rotation randomizer sets a random rotation along a each configured axes of rotation each time a block or item is
+placed. There are two randomizer modes: RANDOM and FIXED_STEP.
+
+![Rotation Randomizer - Random Mode](./img/functions/build-rotation-randomizer-random.gif)
+
+The random mode can be enabled by selecting RANDOM from the Randomizer dropdown box. Once RANDOM is selected you will
+see checkboxes for the Y, X, and Z rotation axes as well as a Min and Max adjacent to each axis. Clicking the checkbox
+and selecting one or more of the Y, X, or Z axes will enable randomization along that axis. The Min and Max define a
+configurable range for the adjacent axis in degrees. When the axis is randomized, the result will be between the Min
+and the Max values.
+
+![Rotation Randomizer - Fixed Step Mode](./img/functions/build-rotation-randomizer-fixedstep.gif)
+
+The FIXED_STEP randomizer mode will add a fixed increment to the selected axes after a block or item is placed. The
+checkboxes for Y, X, or Z axes will enable the rotation step for all that are selected. The Step is the value of the
+fixed increment to add to the angle in degrees. This can be any number from -180 to 180.
+
+To disable the Rotation Randomizer select OFF from the Randomizer dropdown box.
+
 ## Freeblock Placement
+
+The Freeblock Placement function allows you to force the blocks to a grid that is different than the default 1x1x1. It
+also has the ability to apply a translation offset to a block which allows you to place blocks at increments smaller
+than the 1x1x1 grid.
+
+![Freeblock Placement](./img/functions/build-freeblockplacement.gif)
+
+Selecting the checkbox for "Apply Grid to Freeblocks" will force freeblocks to be placed along the vertical and
+horizontal grid as defined by the values of the "Horizontal Grid" and "Vertical Grid". The plugin overwrites the mouse
+location with the new grid location so you will need to keep your mouse still when you place it.
+
+> NOTE: Apply Grid to Freeblocks works best with whole numbers and does not support numbers less than 1.
+
+Selecting the checkbox for "Apply Translation to Freeblocks" will add the values of the X, Y, and Z translations to
+the X, Y, and Z, axes, respectively. This works well to offset a block slight amounts less than 1.0 allowing you to
+place freeblocks in places that would normally not be reachable by the 1x1x1 default grid.
 
 ## Default Block Mode
 
