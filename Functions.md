@@ -4,7 +4,8 @@ will preset each of the individual functions of the plugin, sorted by their loca
 
 * [Action](./Functions#action)
     * [Quicksave](./Functions#quicksave)
-    * [Hotkeys](./Functions#hotkeys)
+    * [Hotkeys Display](./Functions#hotkeys-display)
+    * [Presets Quick Access](./Functions#presets-quick-access)
 * [Display](./Functions#display)
     * [Block Helpers](./Functions#block-helpers)
     * [Block Cursor](./Functions#block-cursor)
@@ -22,6 +23,8 @@ will preset each of the individual functions of the plugin, sorted by their loca
     * [Podium Check](./Functions#podium-check)
     * [Cursor Position](./Functions#cursor-position)
 * [Other](./Functions#other)
+    * [Remember Placement Modes](./Functions#remember-placement-modes)
+    * [Hotkeys](./Functions#hotkeys)
     * [Presets](./Functions#presets)
     * [Editor Inventory](./Functions#editor-inventory)
 
@@ -37,7 +40,7 @@ The "Save Map" button will instantly save the map. This uses a function inside t
 map name and saves to a file without any dialogs. If you would like to save the map to a different map name then use
 the normal saving method through the editor UI or with the hotkey <kbd>S</kbd>.
 
-## Hotkeys
+## Hotkeys Display
 
 "Hover for Active Hotkeys" will display a tooltip with the currently active plugin hotkeys. This does not include game
 hotkeys but only hotkeys from the plugin.
@@ -45,6 +48,10 @@ hotkeys but only hotkeys from the plugin.
 Plugin hotkeys can be enabled, disabled, and rebound from within the plugin settings. Open the plugin settings from the
 top bar menu **Openplanet | Settings | Editor Helpers**. Then scroll down until you see the "Hotkeys" header.
 
+## Presets Quick Access
+
+Any configured presets will display buttons in this second of the action group. Clicking the buttons will apply the
+associated preset. See [Presets](./Functions#presets) for more information about creating and managing presets.
 
 # Display
 
@@ -245,6 +252,14 @@ anything else to this function.
 
 There are other feature of the Editor Helpers plugin that do not appear in a section on the main window. These could
 have their own windows or no user interface at all.
+
+## Remember Placement Modes
+
+TODO
+
+## Hotkeys
+
+TODO
 
 ## Presets
 
