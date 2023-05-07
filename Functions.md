@@ -111,7 +111,32 @@ The build section of the plugin interface contains functions which interact with
 
 ## Custom Item Placement
 
-TODO
+The Custom Item Placement function allows you to manipulate the placement parameters of items on the fly. Normally, the
+placement grid of an item is preset by the item author and cannot be changed without going into the item editor.
+However, using this interface you can override the data set by the item author without changing or saving over the
+existing item files.
+
+![Custom Item Placement UI](./img/functions/build-customitemplacement-ui.gif)
+
+The "Ghost Item Mode" checkbox toggles whether items should be forced into ghost item mode. Ghost item mode disables
+items from interacting with existing blocks or items in the map when you place them. Items placed in ghost mode will
+be placed directly at your cursor location.
+
+When the "Item Autorotation" checkbox it will enable the autorotation flag for the currently selected item as well as
+force the item grid to be 0 in horizontal and 0 in vertical. Item autorotation makes the item align itself to the
+angle of whatever surface you place it on.
+
+The "Apply Grid to Items" checkbox, when selected, will forced the selected item to be placed on a grid matching the
+values of the "Horizontal Grid" and "Vertical Grid". The values of Horizontal/Vertical Grid are used like step sizes
+so if you would like for the item to be forced to the normal block grid then use 32 for Horizontal and 8 for Vertical.
+To have a grid that would be the same as the freeblock mode placement set the Horizontal and Vertical to 1.
+
+The Item pivot is the point about which the item rotates when you Left click or using arrow keys. Sometimes you may
+want to pivot an item in a very specific way that requires the pivot point be moved. Clicking the "Apply Custom Pivot"
+will take the values in the "Pivot X", "Pivot Y", and "Pivot Z" and apply them to the item pivot.
+
+> NOTE: Some items may have multiple pivot points already created by the author. In that case, press <kbd>Q</kbd> to
+> cycle through the pivots until you reach the last one. This is the one that will be manipulated by the plugin.
 
 ## Precise Rotation
 
