@@ -10,7 +10,6 @@ will preset each of the individual functions of the plugin, sorted by their loca
     * [Block Cursor](./Functions#block-cursor)
     * [Placement Grid](./Functions#placement-grid)
     * [Camera Mode](./Functions#camera-mode)
-    * [Custom Palette](./Functions#custom-palette)
 * [Build](./Functions#build)
     * [Custom Item Placement](./Functions#custom-item-placement)
     * [Precise Rotation](./Functions#precise-rotation)
@@ -22,6 +21,9 @@ will preset each of the individual functions of the plugin, sorted by their loca
     * [Locators](./Functions#locators)
     * [Podium Check](./Functions#podium-check)
     * [Cursor Position](./Functions#cursor-position)
+* [Other](./Functions#other)
+    * [Presets](./Functions#presets)
+    * [Editor Inventory](./Functions#editor-inventory)
 
 # Action
 
@@ -96,23 +98,13 @@ of the screen. The Orbital camera can also be controlled using <kbd>Alt</kbd>+<k
 The Free camera has the same controls as the racing cam 7. It can be moved using the arrow keys, rotated using the
 <kbd>RMB</kbd> button, and raise/lowered with <kbd>PG UP</kbd>/<kbd>PG DN</kbd>.
 
-## Custom Palette
-
-The Custom Palette allows you to build a "palette" of blocks, items, or macroblocks which you can quickly and easily
-access. It can be helpful while building scenery where you need to repeatedly place from a small selection of objects.
-
-It also has built in capability to randomize from inside your palette whenever you place an object. This could be
-particularly helpful if you are placing different kinds of trees, bushes, rocks, or other natural objects and are
-trying to create a semi-random distribution of different ones.
-
-You can open the Custom Palette window by checking the box next to "Show Custom Palette Window" or from the Openplanet
-top bar under **Plugins | Editor Helpers | Custom Palette**.
-
 # Build
 
 The build section of the plugin interface contains functions which interact with blocks and items as you are building.
 
 ## Custom Item Placement
+
+TODO
 
 ## Precise Rotation
 
@@ -128,21 +120,21 @@ As an added convenience, the step size is provided for matching angles of ingame
 selection changes what will get added or subtracted from the current angle when you click the "+" or "-" buttons to the
 right of the angle. The slope step sizes are:
 
-| Preset Name  | Angle (degrees)  |
-|--------------|------------------|
-| Default      |             15.0 |
-| Half-Bislope | atan  4.0 / 32.0 |
-| BiSlope      | atan  8.0 / 32.0 |
-| Slope2       | atan 16.0 / 32.0 |
-| Slope3       | atan 24.0 / 32.0 |
-| Slope4       | atan 32.0 / 32.0 |
+| Preset Name  | Angle (degrees) |
+|--------------|-----------------|
+| Default      |            15.0 |
+| Half-Bislope |  atan(4.0/32.0) |
+| BiSlope      |  atan(8.0/32.0) |
+| Slope2       | atan(16.0/32.0) |
+| Slope3       | atan(24.0/32.0) |
+| Slope4       | atan(32.0/32.0) |
 
 In Trackmania Stadium, the ingame slopes are BiSlope for road and Slope2 for platform. You might find some usefulness
 out of the additional presets nevertheless.
 
 ## Rotation Randomizer
 
-The rotation randomizer sets a random rotation along a each configured axes of rotation each time a block or item is
+The rotation randomizer sets a random rotation along every configured axes of rotation each time a block or item is
 placed. There are two randomizer modes: RANDOM and FIXED_STEP.
 
 ![Rotation Randomizer - Random Mode](./img/functions/build-rotation-randomizer-random.gif)
@@ -150,8 +142,8 @@ placed. There are two randomizer modes: RANDOM and FIXED_STEP.
 The random mode can be enabled by selecting RANDOM from the Randomizer dropdown box. Once RANDOM is selected you will
 see checkboxes for the Y, X, and Z rotation axes as well as a Min and Max adjacent to each axis. Clicking the checkbox
 and selecting one or more of the Y, X, or Z axes will enable randomization along that axis. The Min and Max define a
-configurable range for the adjacent axis in degrees. When the axis is randomized, the result will be between the Min
-and the Max values.
+configurable range for the axis in degrees. When the axis is randomized, the result will be between the Min and the Max
+values.
 
 ![Rotation Randomizer - Fixed Step Mode](./img/functions/build-rotation-randomizer-fixedstep.gif)
 
@@ -180,6 +172,8 @@ the X, Y, and Z, axes, respectively. This works well to offset a block slight am
 place freeblocks in places that would normally not be reachable by the 1x1x1 default grid.
 
 ## Default Block Mode
+
+TODO
 
 ## Mood Changer
 
@@ -236,8 +230,8 @@ The podium check also includes an option to display a small notification in the 
 there is an invalid number of podiums on the map whenever it is saved. This notification can be enabled, disabled, and
 configured in the Openplanet settings.
 
-If you want a more game-native podium reminder check out my port of dommy's reminder plugin from Trackmania 2
-([link](https://gist.github.com/skybaks/cea41815f27b5e4422a7e95006f2f4d7)).
+If you want a more game-native podium reminder check out [my port of dommy's reminder plugin from Trackmania
+2](https://gist.github.com/skybaks/cea41815f27b5e4422a7e95006f2f4d7).
 
 ## Cursor Position
 
@@ -246,3 +240,51 @@ If you want a more game-native podium reminder check out my port of dommy's remi
 The cursor position function is a very simple display of the \<X,Y,Z> position of the block cursor according to the
 freeblock coordinate grid. In this grid, each standard block unit is 32.0 wide and 8.0 tall. There is really not
 anything else to this function.
+
+# Other
+
+There are other feature of the Editor Helpers plugin that do not appear in a section on the main window. These could
+have their own windows or no user interface at all.
+
+## Presets
+
+TODO
+
+## Editor Inventory
+
+The Editor Inventory function provides a searchable interface to find blocks, items, or macroblocks. It also keeps
+track of the recently used blocks, items, or macroblocks and allows you to create your own custom collections.
+
+You can open the Editor Inventory window from the Openplanet top bar under **Plugins | Editor Helpers | Editor
+Inventory** or from the **Windows | Editor Inventory** menu bar in the plugin main window.
+
+![Searchable Inventory](./img/functions/other-editorinventory-inventory.gif)
+
+The Editor Inventory window shows three tabs: Search, Recent, and Custom. The Search tab contains a list of everything
+in your inventory including custom items and custom blocks. Every inventory object is listed with the full folder bath
+using `/` as the separator. Blocks begin with "Block/", items begin with "Item/", and macroblocks begin with
+"Macroblock/".
+
+Typing into the Filter textbox will filter down the list as you type. The search is case insensitive and will match
+your filter text against the full path name of the inventory object.
+
+The "Recent" tab of the Editor Inventory window contains a history of the recent blocks, items, or macroblocks you
+have used. By default, the last 10 will be displayed in a list here with the top being the most recent. You can
+configure the amount to show here in the Openplanet settings for Editor Helpers.
+
+![Custom Inventory Collections](./img/functions/other-editorinventory-custom.gif)
+
+The Custom tab of the Editor Inventory window allows you to create your own custom collections (or "Palettes") of
+inventory objects. Clicking "New Palette" will create a new empty palette. The default name is "Palette" but you can
+change that by clicking on the tab for it, entering your desired name in the textbox adjacent to the Set Name button,
+and then clicking the Set Name button.
+
+Add or remove inventory objects (Blocks, Items or Macroblocks) to the current palette by selecting them from the
+game's inventory and then clicking either the "Add" or "Remove" button.
+
+Under the "Build" category on the Custom tab there is a Randomizer which has two active modes: Random and Cycle. When
+the Random mode is selected, a random object will be chosen from your active palette right after you place a block,
+item, or macroblock in the map. When the Cycle mode is selected, instead of chosing a random object from within the
+palette it will simply choose the next object in the list and loop around when it reaches the end.
+
+Selecting the "None" mode for the Randomizer will turn it off.
