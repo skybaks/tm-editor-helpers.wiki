@@ -4,7 +4,7 @@ will preset each of the individual functions of the plugin, sorted by their loca
 
 * [Action](./Functions#action)
     * [Quicksave](./Functions#quicksave)
-    * [Hotkeys Display](./Functions#hotkeys-display)
+    * [Hotkeys](./Functions#hotkeys)
     * [Presets](./Functions#presets)
 * [Display](./Functions#display)
     * [Block Helpers](./Functions#block-helpers)
@@ -24,7 +24,6 @@ will preset each of the individual functions of the plugin, sorted by their loca
     * [Cursor Position](./Functions#cursor-position)
 * [Other](./Functions#other)
     * [Remember Placement Modes](./Functions#remember-placement-modes)
-    * [Hotkeys](./Functions#hotkeys)
     * [Editor Inventory](./Functions#editor-inventory)
 
 # Action
@@ -39,13 +38,22 @@ The "Save Map" button will instantly save the map. This uses a function inside t
 map name and saves to a file without any dialogs. If you would like to save the map to a different map name then use
 the normal saving method through the editor UI or with the hotkey <kbd>S</kbd>.
 
-## Hotkeys Display
+## Hotkeys
 
 "Hover for Active Hotkeys" will display a tooltip with the currently active plugin hotkeys. This does not include game
 hotkeys but only hotkeys from the plugin.
 
 Plugin hotkeys can be enabled, disabled, and rebound from within the plugin settings. Open the plugin settings from the
 top bar menu **Openplanet | Settings | Editor Helpers**. Then scroll down until you see the "Hotkeys" header.
+
+![Hotkeys Settings Page](./img/functions/action-hotkeys-settings.gif)
+
+To enable a hotkey, select the checkbox labeled "Enabled". The current key bound to an action is displayed in the
+"Key" column. To rebind the key assignment, click the "Rebind" button then press the new key. If you change your mind
+after clicking "Rebind" you will noticed that the button text changes to "Cancel". Click the "Cancel" to abort the
+rebinding.
+
+If multiple actions are bound to the same key, all of them will be triggered.
 
 ## Presets
 
@@ -322,10 +330,6 @@ This function works entirely in the background and covers two very specific use 
     to your previous mode instead of always going to Block mode.
 2. When you are in the selection mode doing "Selection Remove" and then press <kbd>Alt</kbd> to use the camera, the
     game would return you to "Selection Add" but the plugin remembers and returns you to "Selection Remove"
-
-## Hotkeys
-
-TODO
 
 ## Editor Inventory
 
