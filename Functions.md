@@ -5,7 +5,7 @@ will preset each of the individual functions of the plugin, sorted by their loca
 * [Action](./Functions#action)
     * [Quicksave](./Functions#quicksave)
     * [Hotkeys Display](./Functions#hotkeys-display)
-    * [Presets Quick Access](./Functions#presets-quick-access)
+    * [Presets](./Functions#presets)
 * [Display](./Functions#display)
     * [Block Helpers](./Functions#block-helpers)
     * [Block Cursor](./Functions#block-cursor)
@@ -25,7 +25,6 @@ will preset each of the individual functions of the plugin, sorted by their loca
 * [Other](./Functions#other)
     * [Remember Placement Modes](./Functions#remember-placement-modes)
     * [Hotkeys](./Functions#hotkeys)
-    * [Presets](./Functions#presets)
     * [Editor Inventory](./Functions#editor-inventory)
 
 # Action
@@ -48,10 +47,36 @@ hotkeys but only hotkeys from the plugin.
 Plugin hotkeys can be enabled, disabled, and rebound from within the plugin settings. Open the plugin settings from the
 top bar menu **Openplanet | Settings | Editor Helpers**. Then scroll down until you see the "Hotkeys" header.
 
-## Presets Quick Access
+## Presets
 
 Any configured presets will display buttons in this second of the action group. Clicking the buttons will apply the
-associated preset. See [Presets](./Functions#presets) for more information about creating and managing presets.
+associated preset.
+
+Presets are quick ways to apply specific settings to certain parts of the Editor Helpers plugin. For instance, you
+could create a preset that would reset the Custom Item Placement grid back to 32x8 whenever you press it. Anything you
+see in the Editor Helpers Main Window can be controlled from a preset.
+
+You can open the Presets window from the Openplanet top bar under **Plugins | Editor Helpers | Presets** or from the
+**Windows | Presets** menu bar in the plugin main window.
+
+![Presets Configuration Window](./img/functions/action-presets-window.gif)
+
+From the Preset window you can create new presets, delete existing presets, or update the data in presets.
+
+To create a new preset, click the "New Preset" button. A new preset will be created and it will be displayed as a
+below named "Preset". To rename the preset to something more meaningful, type your desired name into the textbox next
+to "Set Name" and then click that button.
+
+The preset tab is split into a left and right area. On the left side, you select which elements in the Editor Helpers
+window should be controlled by the preset. If you have the Editor Helpers main window open, as you hover over the
+checkboxes in this section you will see the linked elements on the Editor Helpers main window get highlighted.
+
+On the right side of the preset tab you will see the data which is stored in the preset. To change the data in the
+preset, make changes to the linked portions of the Editor Helpers main window and then click the "Update Preset Data"
+button. You can then use the "Apply Preset" button to test and see what will happen when the preset is activated.
+
+Each preset can be bound to a hotkey. See [Hotkeys](./Functions#hotkeys) for information about binding and configuring
+hotkeys.
 
 # Display
 
@@ -283,10 +308,6 @@ have their own windows or no user interface at all.
 TODO
 
 ## Hotkeys
-
-TODO
-
-## Presets
 
 TODO
 
