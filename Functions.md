@@ -315,7 +315,13 @@ have their own windows or no user interface at all.
 
 ## Remember Placement Modes
 
-TODO
+This function works entirely in the background and covers two very specific use cases:
+
+1. When you are testing a map, it remembers what placement mode (Block/Item/Macroblock) you were using before going
+    into test mode. Then when you press <kbd>Esc</kbd> or <kbd>Ctrl</kbd> to get out of test mode, it swaps you back
+    to your previous mode instead of always going to Block mode.
+2. When you are in the selection mode doing "Selection Remove" and then press <kbd>Alt</kbd> to use the camera, the
+    game would return you to "Selection Add" but the plugin remembers and returns you to "Selection Remove"
 
 ## Hotkeys
 

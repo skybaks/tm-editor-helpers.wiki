@@ -2,6 +2,8 @@ The Editor Helpers wiki contains guides on how to use the many features of the t
 tool is doing under the hood in many cases. Hopefully, by reading this you can enhance your understanding of the plugin
 as well as the Trackmania map editor in general.
 
+* [Features Full Reference](./Functions)
+
 ## Introduction to the Plugin
 
 The Editor Helpers plugin is a tool developed using the Openplanet scripting platform to expose capability in the
