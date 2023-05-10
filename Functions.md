@@ -230,7 +230,17 @@ place freeblocks in places that would normally not be reachable by the 1x1x1 def
 
 ## Default Block Mode
 
-TODO
+Are you switching back and forth between Block, Item, and/or Macroblock mode and tired of always pressing the button
+multiple times to toggle to the correct placement mode? That's where this function comes into play!
+
+![Default Modes Interface](./img/functions/build-defaultblockmodes.gif)
+
+The mode defaults interface allows you to enable or disable a default for Block, Item, or Macroblock placement mode
+individually. To enable for one of those three, select the checkbox next to the desired mode and then pick what you
+would like to be the default. Next time you switch to that placement mode, it will automatically go to your selected
+default mode instead of the game's default.
+
+To disable the mode default, deselect the checkbox next to the placement mode.
 
 ## Mood Changer
 
