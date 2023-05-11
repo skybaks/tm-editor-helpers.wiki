@@ -3,7 +3,7 @@ tool is doing under the hood in many cases. Hopefully, by reading this you can e
 as well as the Trackmania map editor in general.
 
 * [Features Full Reference](./Functions)
-* [Other Editor Plugins](./RelatedPlugins)
+* [Other Editor Plugins](./Related-Plugins)
 
 ## Introduction to the Plugin
 
