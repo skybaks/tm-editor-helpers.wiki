@@ -1,7 +1,3 @@
----
-title: Features Full Reference
----
-
 The interface of the plugin is sorted in 4 distinct sections: Action, Display, Build, and Info. Contained within each
 of these sections there are a variety of functions which can manipulate or interact with the editor. On this page we
 will preset each of the individual functions of the plugin, sorted by their location in the user interface.
