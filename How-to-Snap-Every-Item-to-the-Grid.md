@@ -34,5 +34,5 @@ height.
 
 # Related
 
-See the reference for [Custom Item Placement](./Functions#custom-item-placement) to read more about overriding the
+See the reference for [Custom Item Placement](./Home#custom-item-placement) to read more about overriding the
 item grid and other properties.
