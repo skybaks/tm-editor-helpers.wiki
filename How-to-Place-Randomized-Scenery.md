@@ -111,8 +111,8 @@ the activated rotation axes of the Rotation Randomizer and the rotation angle li
 In this tutorial we used a custom palette which was entirely made up from Items. However, it would be entirely
 possible to create a custom palette that included Blocks, Macroblocks, Items, or a mixture of all three.
 
-If you have a mixture of different kinds of objects in a palette, when the randomizer switches from one to the other
-it you will end up in the default placement mode for that kind of object.
+If you have a mixture of different kinds of objects in a palette, when the randomizer switches from one kind to another
+you will end up in the default placement mode for that kind of object.
 
 If, for example, you want all your blocks to be placed in ghost mode or all your items to be placed in free ground
 mode, you should use the [Default Block Mode](./Home#default-block-mode) function.
