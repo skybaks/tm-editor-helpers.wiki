@@ -11,6 +11,8 @@ plugins.
     opening the track editor in ManiaPlanet
 * [Blocks & Items Counter](https://openplanet.dev/plugin/blocksitemscounter) - Count all blocks and items and display
     their size
+* [Compute Ding](https://openplanet.dev/plugin/computeding) - Bleep bloop and flash the game window when the editor
+    finishes computing shadows.
 * [DuplicateFinder](https://openplanet.dev/plugin/duplicatefinder) - Find Blocks & Items placed at the same position
 * [Editor++](https://openplanet.dev/plugin/editor) - Powerful & extensible toolbox for the Advanced Editor
 * [Editor Camera Hotkeys](https://openplanet.dev/plugin/editorcamerahotkeys) - Hotkeys for the editor to move the
