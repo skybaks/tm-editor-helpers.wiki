@@ -42,6 +42,8 @@ plugins.
     look like in-game
 * [Track Generator](https://openplanet.dev/plugin/trackgenerator) - Generates as many bad tracks as you want!
 * [Track Generator Extended](https://openplanet.dev/plugin/trackgeneratorextended) - Connects random blocks together
+* [Unclaimed Checkpoint Indicator](https://openplanet.dev/plugin/unclaimedcheckpointindicator) - Displays a dot on
+    every checkpoint that has not been taken
 * [Warp to Waypoint](https://openplanet.dev/plugin/warptowaypoint) - Editor helper to quickly navigate between
     CPs/Waypoints
 
