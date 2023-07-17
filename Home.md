@@ -64,6 +64,12 @@ The "Save Map" button will instantly save the map. This uses a function inside t
 map name and saves to a file without any dialogs. If you would like to save the map to a different map name then use
 the normal saving method through the editor UI or with the hotkey <kbd>S</kbd>.
 
+#### Backup Copies
+
+In the settings for quicksave, there is an option to create a backup copy of the map each time it is saved. When this
+is enabled these copies will be placed in a folder called Quicksaves_EditorHelpers in the Maps folder. Additionally,
+there is another setting which will enable a brief notification with the name of the copied map.
+
 ### Hotkeys
 
 "Hover for Active Hotkeys" will display a tooltip with the currently active plugin hotkeys. This does not include game
@@ -99,7 +105,8 @@ From the Preset window you can create new presets, delete existing presets, or u
 
 To create a new preset, click the "New Preset" button. A new preset will be created and it will be displayed as a
 below named "Preset". To rename the preset to something more meaningful, type your desired name into the textbox next
-to "Set Name" and then click that button.
+to "Set Name" and then click that button. When there is more than one preset you can reorder the tabs using the "Shift
+Left" and "Shift Right" buttons.
 
 The preset tab is split into a left and right area. On the left side, you select which elements in the Editor Helpers
 window should be controlled by the preset. If you have the Editor Helpers main window open, as you hover over the
@@ -111,6 +118,10 @@ button. You can then use the "Apply Preset" button to test and see what will hap
 
 Each preset can be bound to a hotkey. See [Hotkeys](./Home#hotkeys) for information about binding and configuring
 hotkeys.
+
+The "Plugin Defaults" preset will be created automatically. This contains the default state of the Editor Helpers
+plugin. Unlike other presets, it cannot be edited but it can be deleted. If you delete it and then wish to recreate it
+there is a button in the settings.
 
 ## Display
 
@@ -349,13 +360,15 @@ have their own windows or no user interface at all.
 
 ### Remember Placement Modes
 
-This function works entirely in the background and covers two very specific use cases:
+This function works entirely in the background and covers three very specific use cases:
 
 1. When you are testing a map, it remembers what placement mode (Block/Item/Macroblock) you were using before going
     into test mode. Then when you press <kbd>Esc</kbd> or <kbd>Ctrl</kbd> to get out of test mode, it swaps you back
     to your previous mode instead of always going to Block mode.
 2. When you are in the selection mode doing "Selection Remove" and then press <kbd>Alt</kbd> to use the camera, the
     game would return you to "Selection Add" but the plugin remembers and returns you to "Selection Remove"
+3. When you have color selections on the block color widget or the force macroblock color widget and you leave the
+    editor, the plugin will remember those selections when you reenter the editor.
 
 ### Editor Inventory
 
@@ -387,7 +400,10 @@ change that by clicking on the tab for it, entering your desired name in the tex
 and then clicking the Set Name button.
 
 Add or remove inventory objects (Blocks, Items or Macroblocks) to the current palette by selecting them from the
-game's inventory and then clicking either the "Add" or "Remove" button.
+game's inventory and then clicking either the "Add" or "Remove" button. The "Shift Up" and "Shift Down" buttons will
+move the currently selected object up or down in the current palette.
+
+Reorder the custom palette tabs using the "Shift Left" and "Shift Right" buttons.
 
 Under the "Build" category on the Custom tab there is a Randomizer which has two active modes: Random and Cycle. When
 the Random mode is selected, a random object will be chosen from your active palette right after you place a block,
