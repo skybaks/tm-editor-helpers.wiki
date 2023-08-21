@@ -318,8 +318,10 @@ contains a link to where that particular piece of media can be downloaded.
 Expand or collapse the Locators table by clicking on the "Locators" header. The icon on the right shows that the
 referenced media either contains a valid url or is an embedded game resource. The columns are the following:
 
-* **Status Icon**: Displays a green chain link when the media is valid and a red broken chain when there is not a URL
+* **Status Icon**: Displays a green checkmark when the media is valid and a red X when there is not a URL
     associated with the media.
+* **URL Validity Icon** (Optional): Enabled in the plugin settings, this column displays either a green chain link icon
+    or a red broken chain icon to indicate whether or not there was a valid response from the embedded media URL.
 * **File**: The file column of the locators table contains the filename as the game sees it. It is a relative path to a
     real or virtual location in the game files.
 * **Url**: If the media is not an embedded game resource then this will display the link to the media which is embedded
