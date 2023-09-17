@@ -188,18 +188,30 @@ existing item files.
 
 ![Custom Item Placement UI](./img/functions/build-customitemplacement-ui.gif)
 
+#### Ghost Item Mode
+
 The "Ghost Item Mode" checkbox toggles whether items should be forced into ghost item mode. Ghost item mode disables
 items from interacting with existing blocks or items in the map when you place them. Items placed in ghost mode will
 be placed directly at your cursor location.
+
+#### Item Autorotation
 
 When the "Item Autorotation" checkbox it will enable the autorotation flag for the currently selected item as well as
 force the item grid to be 0 in horizontal and 0 in vertical. Item autorotation makes the item align itself to the
 angle of whatever surface you place it on.
 
+Items placed in autorotation mode need to anchor to a block which has been placed in normal block mode. To put the item
+on a block that was placed in ghost or free block mode you need to put a normal block such that the bounding box
+intersects with the other block.
+
+#### Item Grid
+
 The "Apply Grid to Items" checkbox, when selected, will forced the selected item to be placed on a grid matching the
 values of the "Horizontal Grid" and "Vertical Grid". The values of Horizontal/Vertical Grid are used like step sizes
 so if you would like for the item to be forced to the normal block grid then use 32 for Horizontal and 8 for Vertical.
 To have a grid that would be the same as the freeblock mode placement set the Horizontal and Vertical to 1.
+
+#### Item Pivot
 
 The Item pivot is the point about which the item rotates when you Left click or using arrow keys. Sometimes you may
 want to pivot an item in a very specific way that requires the pivot point be moved. Clicking the "Apply Custom Pivot"
