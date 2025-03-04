@@ -301,6 +301,8 @@ To disable the mode default, deselect the checkbox next to the placement mode.
 
 ### Mood Changer
 
+> NOTE: When using a texture mod, setting a custom time of day is not supported by the game.
+
 The mood changer function is an interface to the map's time of day. From this you can set the map to be any time of day
 from 00:00:00 to 23:59:59.
 
